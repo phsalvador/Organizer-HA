@@ -2,9 +2,9 @@
 # 🛡️ Painel de Disciplina: Operação Sem Bagunça
 
 ![Status](https://img.shields.io/badge/Status-Ativo-brightgreen)
-![Dias](https://img.shields.io/badge/Dias%20Sem%20Bagunça-134-blue?style=for-the-badge)
+![Dias](https://img.shields.io/badge/Dias%20Sem%20Bagunça-135-blue?style=for-the-badge)
 
-## 📊 Contador Atual: 134 dias
+## 📊 Contador Atual: 135 dias
 
 *“A organização é o caminho para a clareza mental.”*
 
